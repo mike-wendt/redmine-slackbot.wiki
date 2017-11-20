@@ -1,0 +1,13 @@
+## Usage Guide
+* [Creating Issues - Assiged to You](https://github.com/mike-wendt/redmine-slackbot/wiki#creating-issues---assigned-to-you)
+* [Creating Issues - Assiged to Others](https://github.com/mike-wendt/redmine-slackbot/wiki#creating-issues---assigned-to-others)
+* [Assigning Issues](https://github.com/mike-wendt/redmine-slackbot/wiki#assigning-issues)
+* [Updating Issues](https://github.com/mike-wendt/redmine-slackbot/wiki#updating-issues)
+* [Changing Status of Issues](https://github.com/mike-wendt/redmine-slackbot/wiki#changing-status-of-issues)
+* [Closing & Rejecting Issues](https://github.com/mike-wendt/redmine-slackbot/wiki#closing--rejecting-issues)
+* [Listing Issues](https://github.com/mike-wendt/redmine-slackbot/wiki#listing-issues)
+* [Scrum Report](https://github.com/mike-wendt/redmine-slackbot/wiki#scrum-report)
+* [End of Day Report](https://github.com/mike-wendt/redmine-slackbot/wiki#end-of-day-report)
+* [Top 5](https://github.com/mike-wendt/redmine-slackbot/wiki#top-5)
+* [Keywords](https://github.com/mike-wendt/redmine-slackbot/wiki#keywords)
+* [Using Multiple Keywords](https://github.com/mike-wendt/redmine-slackbot/wiki#using-multiple-keywords)
