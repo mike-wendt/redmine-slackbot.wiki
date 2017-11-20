@@ -1,5 +1,5 @@
 ## Usage Guide
-* [Creating Issues - Assiged to You](https://github.com/mike-wendt/redmine-slackbot/wiki#creating-issues---assigned-to-you)
+* [Creating Issues - Assiged to You](https://github.com/mike-wendt/redmine-slackbot/wiki/Creating-Issues---Assigned-to-You)
 * [Creating Issues - Assiged to Others](https://github.com/mike-wendt/redmine-slackbot/wiki#creating-issues---assigned-to-others)
 * [Assigning Issues](https://github.com/mike-wendt/redmine-slackbot/wiki#assigning-issues)
 * [Updating Issues](https://github.com/mike-wendt/redmine-slackbot/wiki#updating-issues)
