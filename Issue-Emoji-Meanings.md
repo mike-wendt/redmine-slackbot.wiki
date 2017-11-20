@@ -1,4 +1,4 @@
-Issues are tagged with an emoji to show how recently they were updated, these are seen in the `scrum` and `eod` commands:
+Issues are tagged with an emoji to show how recently they were updated, these are seen in the `scrum`, `eod`, and `t5` commands:
 
 - :zap: created and updated today
 - :sunny: updated today
