@@ -119,9 +119,9 @@ redminebot [10:00]
 @mikew :white_check_mark: Created #535 Push latest code in project `App` with version `v1` assigned to Josh Patterson
 ```
 
-### Assigning Issues
+## Assigning Issues
 
-#### `assign`
+### `assign`
 
 **Function:** Assgin an existing issue to a new user with a comment
 
