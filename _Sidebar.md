@@ -10,3 +10,4 @@
 * [End of Day Report](https://github.com/mike-wendt/redmine-slackbot/wiki/End-of-Day-Report)
 * [Top 5](https://github.com/mike-wendt/redmine-slackbot/wiki/Top-5)
 * [Keywords](https://github.com/mike-wendt/redmine-slackbot/wiki/Keywords)
+* [Issue Emoji Meanings](https://github.com/mike-wendt/redmine-slackbot/wiki/Issue-Emoji-Meanings)
