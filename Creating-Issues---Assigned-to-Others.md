@@ -4,7 +4,7 @@
 
 **Usage:** `@redminebot issueto <name> <subject>`
 
-* `<name>` - User assigned to issue (can be first, last, or user name in Redmine)
+* `<name>` - User assigned to issue (can be last, first, or user name in Redmine)
 * `<subject>` - Title for the created issue (can use **Estimate Time** keyword)
 
 **Example:**
@@ -23,7 +23,7 @@ redminebot [10:00]
 **Usage:** `@redminebot issuepto <project> <name> <subject>`
 
 * `<project>` - Project name or ID
-* `<name>` - User assigned to issue (can be first, last, or user name in Redmine)
+* `<name>` - User assigned to issue (can be last, first, or user name in Redmine)
 * `<subject>` - Title for the created issue (can use **Estimate Time** keyword)
 
 **Example:**
@@ -43,7 +43,7 @@ redminebot [10:00]
 
 * `<project>` - Project name or ID
 * `<version>` - Version name or ID
-* `<name>` - User assigned to issue (can be first, last, or user name in Redmine)
+* `<name>` - User assigned to issue (can be last, first, or user name in Redmine)
 * `<subject>` - Title for the created issue (can use **Estimate Time** keyword)
 
 **Example:**
