@@ -5,7 +5,7 @@
 **Usage:** `@redminebot assign <issue #> <name> <comment>`
 
 * `<issue #>` - Issue ID to assign
-* `<name>` - User assigned to issue (can be first, last, or user name in Redmine)
+* `<name>` - User assigned to issue (can be last, first, or user name in Redmine)
 * `<comment>` - Comment to add to issue (can use **all** keywords)
 
 **Example:**
