@@ -5,3 +5,14 @@ Guide with examples on how to use `redminebot`, for help within Slack use `@redm
 ***IMPORTANT:*** For all operators below no spaces may be used as they will be treated as separate operators. The only exception are the operators `<comment>` and `<subject>` which are the last operators of commands that use them and can include spaces.
 
 ### Guide Sections
+* [Creating Issues - Assiged to You](https://github.com/mike-wendt/redmine-slackbot/wiki/Creating-Issues---Assigned-to-You)
+* [Creating Issues - Assiged to Others](https://github.com/mike-wendt/redmine-slackbot/wiki/Creating-Issues---Assigned-to-Others)
+* [Assigning Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Assigning-Issues)
+* [Updating Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Updating-Issues)
+* [Changing Status of Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Changing-Status-of-Issues)
+* [Closing & Rejecting Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Closing-&-Rejecting-Issues)
+* [Listing Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Listing-Issues)
+* [Scrum Report](https://github.com/mike-wendt/redmine-slackbot/wiki/Scrum-Report)
+* [End of Day Report](https://github.com/mike-wendt/redmine-slackbot/wiki/End-of-Day-Report)
+* [Top 5](https://github.com/mike-wendt/redmine-slackbot/wiki/Top-5)
+* [Keywords](https://github.com/mike-wendt/redmine-slackbot/wiki/Keywords)
