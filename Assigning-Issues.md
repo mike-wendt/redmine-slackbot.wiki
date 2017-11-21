@@ -2,11 +2,11 @@
 
 **Function:** Assgin an existing issue to a new user with a comment
 
-**Usage:** `@redminebot assign <issue #> <name> <comment>`
+**Usage:** `@redminebot assign <issue #> <name> [comment]`
 
 * `<issue #>` - Issue ID to assign
 * `<name>` - User assigned to issue (can be last, first, or user name in Redmine)
-* `<comment>` - Comment to add to issue (can use **all** keywords)
+* `[comment]` - **OPTIONAL** comment to add to issue (can use **all** keywords)
 
 **Example:**
 ```
