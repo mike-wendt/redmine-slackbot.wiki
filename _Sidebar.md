@@ -9,6 +9,7 @@
 * [Listing Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Listing-Issues)
 * [Scrum Report](https://github.com/mike-wendt/redmine-slackbot/wiki/Scrum-Report)
 * [End of Day Report](https://github.com/mike-wendt/redmine-slackbot/wiki/End-of-Day-Report)
+* [End of Week Report](https://github.com/mike-wendt/redmine-slackbot/wiki/End-of-Week-Report)
 * [Top 5](https://github.com/mike-wendt/redmine-slackbot/wiki/Top-5)
 * [Keywords](https://github.com/mike-wendt/redmine-slackbot/wiki/Keywords)
 * [Issue Emoji Meanings](https://github.com/mike-wendt/redmine-slackbot/wiki/Issue-Emoji-Meanings)
