@@ -12,5 +12,5 @@ mikew [10:00]
 @redminebot 535
 
 redminebot [10:00] 
-@mikew Issue: #535
+@mikew Issue: #535 Push latest code
 ```
