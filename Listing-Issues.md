@@ -6,7 +6,7 @@
 
 **Usage:** `@redminebot list [project]`
 
-* `[project]` - Project name or ID **Optional**
+* `[project]` - **OPTIONAL** project name or ID 
 
 ### `listfor`
 
@@ -15,7 +15,7 @@
 **Usage:** `@redminebot listfor <name> [project]`
 
 * `<name>` - User assigned to issue (can be first, last, or user name in Redmine)
-* `[project]` - Project name or ID **Optional**
+* `[project]` - **OPTIONAL** project name or ID
 
 ### `listall`
 
@@ -23,7 +23,7 @@
 
 **Usage:** `@redminebot listall [project]`
 
-* `[project]` - Project name or ID **Optional**
+* `[project]` - **OPTIONAL** project name or ID
 
 ### `listun`
 
@@ -31,4 +31,4 @@
 
 **Usage:** `@redminebot listun [project]`
 
-* `[project]` - Project name or ID **Optional**
+* `[project]` - **OPTIONAL** project name or ID
