@@ -1,5 +1,5 @@
 ## [Usage Guide](https://github.com/mike-wendt/redmine-slackbot/wiki)
-* [Links to Redmine](https://github.com/mike-wendt/redmine-slackbot/wiki/Links-to-Redmine)
+* [Issue Info Commands](https://github.com/mike-wendt/redmine-slackbot/wiki/Issue-Info-Commands)
 * [Creating Issues - Assigned to You](https://github.com/mike-wendt/redmine-slackbot/wiki/Creating-Issues---Assigned-to-You)
 * [Creating Issues - Assigned to Others](https://github.com/mike-wendt/redmine-slackbot/wiki/Creating-Issues---Assigned-to-Others)
 * [Assigning Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Assigning-Issues)
