@@ -25,3 +25,22 @@ mikew [10:00]
 redminebot [10:00] 
 @mikew :white_check_mark: Changed status of #535 Push latest code to `In Progress` with comment `Working on this now`
 ```
+
+#### `rank`
+
+**Function:** For re-ranking an existing issue
+
+**Usage:** `@redminebot rank <issue #> <rank> <comment>`
+
+* `<issue #>` - Issue ID to re-rank
+* `<rank>` - New rank of Top 5 issue (must be 1-5)
+* `<comment>` - Comment to add to issue (can use **all** keywords)
+
+**Example:**
+```
+mikew [10:00] 
+@redminebot rank 536 4 Reprioritizing to lower rank
+
+
+redminebotAPP [10:00] 
+@mikew :memo: Updated #536 Top priority to rank `4` with comment `Reprioritizing to lower rank`
