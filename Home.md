@@ -12,6 +12,7 @@ Guide with examples on how to use `redminebot`, for help within Slack use `@redm
 * [Updating Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Updating-Issues)
 * [Changing Status of Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Changing-Status-of-Issues)
 * [Closing & Rejecting Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Closing-&-Rejecting-Issues)
+* [Watching Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Watching-Issues)
 * [Listing Issues](https://github.com/mike-wendt/redmine-slackbot/wiki/Listing-Issues)
 * [Scrum Report](https://github.com/mike-wendt/redmine-slackbot/wiki/Scrum-Report)
 * [End of Day Report](https://github.com/mike-wendt/redmine-slackbot/wiki/End-of-Day-Report)
